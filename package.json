@@ -1,0 +1,11 @@
+{
+  "name": "library-management-system",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A modular Library Management System demonstrating Factory, Strategy, and Observer patterns with dependency injection.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --experimental-vm-modules src/tests/run.js"
+  }
+}
